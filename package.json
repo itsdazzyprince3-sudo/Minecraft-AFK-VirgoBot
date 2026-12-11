@@ -23,6 +23,6 @@
   },
   "optionalDependencies": {
     "prismarine-viewer": "^1.33.0",
-    "canvas": "^3.2.3"
+    "canvas": "^3.2.4"
   }
 }
