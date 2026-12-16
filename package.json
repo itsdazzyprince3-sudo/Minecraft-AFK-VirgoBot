@@ -12,7 +12,7 @@
   "dependencies": {
     "express": "^4.18.1",
     "minecraft-data": "file:vendor/minecraft-data",
-    "mineflayer": "4.39.0",
+    "mineflayer": "4.39.1",
     "mineflayer-pathfinder": "2.4.5",
     "prismarine-chunk": "file:vendor/prismarine-chunk",
     "prismarine-physics": "file:vendor/prismarine-physics",
